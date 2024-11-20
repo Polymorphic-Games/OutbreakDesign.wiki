@@ -8,7 +8,7 @@ Here is a handy list of sections
 
 [Educational Content]
 
-[Disease Model]
+[[Disease Model]]
 
 [Movement Model]
 
